@@ -1,0 +1,3 @@
+//style
+npm install vuetify@next
+npm install sass sass-loader deepmerge -D

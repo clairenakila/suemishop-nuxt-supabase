@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#slider {
+  width: 200%;
+}
+
+#slider div {
+  width: 50%;
+}
